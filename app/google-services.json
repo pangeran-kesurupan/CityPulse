@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "764089370470",
+    "project_id": "citypulse-9f0b8",
+    "storage_bucket": "citypulse-9f0b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:764089370470:android:35c529d71f208b010f2aa7",
+        "android_client_info": {
+          "package_name": "com.example.citypulse"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "764089370470-ii46fg4d5sksfcgqdmqnup197dpi2q3c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA52QeuOxnYAaurJNmrEnpGBHWnxZgcrK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "764089370470-ii46fg4d5sksfcgqdmqnup197dpi2q3c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Base background: hitam pekat -->
+    <path
+        android:fillColor="#0F0F10"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Soft vignette / glow pusat (abu) biar foreground rocket lebih hidup -->
+    <path
+        android:fillColor="#1AFFFFFF"
+        android:pathData="M54,10c24.3,0 44,19.7 44,44s-19.7,44 -44,44s-44,-19.7 -44,-44s19.7,-44 44,-44z" />
+
+    <!-- Grid lines (halus, abu transparan) -->
+    <!-- vertical -->
+    <path android:fillColor="#00000000" android:pathData="M9,0L9,108" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M19,0L19,108" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M29,0L29,108" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M39,0L39,108" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M49,0L49,108" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M59,0L59,108" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M69,0L69,108" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M79,0L79,108" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M89,0L89,108" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M99,0L99,108" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+
+    <!-- horizontal -->
+    <path android:fillColor="#00000000" android:pathData="M0,9L108,9" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M0,19L108,19" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M0,29L108,29" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M0,39L108,39" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M0,49L108,49" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M0,59L108,59" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M0,69L108,69" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M0,79L108,79" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M0,89L108,89" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M0,99L108,99" android:strokeWidth="0.8" android:strokeColor="#14FFFFFF"/>
+
+    <!-- Launch pad frame (garis fokus tengah) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M19,19h70v70h-70z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#26FFFFFF" />
+
+    <!-- Center crosshair (lebih tipis) -->
+    <path android:fillColor="#00000000" android:pathData="M54,18L54,90" android:strokeWidth="0.8" android:strokeColor="#1FFFFFFF"/>
+    <path android:fillColor="#00000000" android:pathData="M18,54L90,54" android:strokeWidth="0.8" android:strokeColor="#1FFFFFFF"/>
+
+</vector>
